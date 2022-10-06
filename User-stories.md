@@ -4,7 +4,7 @@
 **I** want to create my own to-do list<br>
 **So** that I can keep track of my tasks.<br>
 
-Acceptance Criteria:<br>
+**Acceptance Criteria:**<br>
     **Given** that I'm an authenticated user,<br> 
     **When** I enter the web and create a to-do list,<br>
     **Then** the web shows the page to add the to-do list and after that the created to-do appears on the web page.
