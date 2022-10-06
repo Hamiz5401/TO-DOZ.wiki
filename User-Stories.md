@@ -8,30 +8,25 @@
     &emsp;&emsp;**Given** that I'm an authenticated user,<br> 
     &emsp;&emsp;**When** I enter the web and create a to-do list,<br>
     &emsp;&emsp;**Then** the web shows the page to add the to-do list and after that the created to-do appears on the web page.
+## 2. High Priority tasks will show on home page
+**As** an authenticated student.
+**I** want to know what task is the most important.
+**So** that I can plan when to do it.
 
+**Acceptance criteria:**<br>
+	 &emsp;&emsp;**Given** I am an authenticated user,<br>
+&emsp;&emsp;**When** I create the task I can set how important each task is,<br>
+&emsp;&emsp;**Then** I can see what is more important.
 
-## 2. Can edit their own to-do
+## 3. Filter task bar
+**As** an authenticated student.
+**I** want to search the task by its due date or high priority task.
+**So** that I can find the tasks easier.
 
-**As** a student who wants to change the task detail,<br>
-**I** want to edit my own to-do<br>
-**So** that I can update or change the tasks.<br>
-
-**Acceptance Criteria:**<br>
-    &emsp;&emsp;**Given** that I’m an authenticated user,<br>
-    &emsp;&emsp;**When** I enter the web and click to edit the to-do list,<br>
-    &emsp;&emsp;**Then** the web shows the page to edit the to-do list and after edited and save then the edited to-do list appears on the web page.<br>
-
-## 3. Can delete their own to-do
-
-**As** a student who accidentally create a task,<br>
-**I** want to delete my own to-do<br>
-**So** that I can discard the tasks.<br>
-
-**Acceptance Criteria:**<br>
-    &emsp;&emsp;**Given** that I’m an authenticated user,<br>
-    &emsp;&emsp;**When** I enter the web and select a to-do list,<br>
-    &emsp;&emsp;**Then** I delete an existing to-do list.<br>
-    &emsp;&emsp;The web shows the page without the deleted to-do list.<br>
+**Acceptance criteria:**<br>
+	&emsp;&emsp;**Given** I am an authenticated user,<br>
+&emsp;&emsp;**When** I decide what task to do first,<br>
+&emsp;&emsp;**Then** I can choose what to do next.
 
 ## 4. The missing task will be in a Missing tab.
 
@@ -54,4 +49,11 @@
 	&emsp;&emsp;**Given** I am an authenticated user, <br>
         &emsp;&emsp;**When** I had finished the tasks, <br>
         &emsp;&emsp;**Then** I should be able to see the past tasks that I finished in the history tab.
+## 6. Sync classes from google classroom
+**As** an authenticated student<br>
+**I** want the app to have classes from google classroom ready for me <br>
+**So** i can add task to each class conveniently without having to manually add class myself<br>
+
+**Acceptance criteria:**<br>
+	&emsp;&emsp;**Given**  that i logged in,<br> &emsp;&emsp;**When** i want to assign task to class,<br> &emsp;&emsp;**Then** all the class from google classroom is available for me to select.
 
