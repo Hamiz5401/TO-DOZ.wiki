@@ -18,9 +18,8 @@
 
 **Acceptance Criteria:**<br>
     &emsp;&emsp;**Given** that I’m an authenticated user,<br>
-    &emsp;&emsp;**When** I enter the web and edit a to-do list,<br>
-    &emsp;&emsp;**Then** the web show the page to edit the to-do list<br>
-    &emsp;&emsp;Click Save then the edited to-do list appears on the web page.<br>
+    &emsp;&emsp;**When** I enter the web and click to edit the to-do list,<br>
+    &emsp;&emsp;**Then** the web shows the page to edit the to-do list and after edited and save then the edited to-do list appears on the web page.<br>
 
 ## 3. Can delete their own to-do
 
