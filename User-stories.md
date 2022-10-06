@@ -12,7 +12,7 @@
 
 ## 2. Can edit their own to-do
 
-**As** a student,<br>
+**As** a student who wants to change the task detail,<br>
 **I** want to edit my own to-do<br>
 **So** that I can update or change the tasks.<br>
 
@@ -24,7 +24,7 @@
 
 ## 3. Can delete their own to-do
 
-**As** a student,<br>
+**As** a student who accidentally create a task,<br>
 **I** want to delete my own to-do<br>
 **So** that I can discard the tasks.<br>
 
@@ -36,7 +36,7 @@
 
 ## 4. The missing task will be in a Missing tab.
 
-**As** a student,<br>
+**As** a student who want to know his/her missing work,<br>
 **I** want to see the task that is missing<br>
 **So** that I know which task I forgot to do.<br>
 
@@ -47,7 +47,7 @@
 
 ## 5. The finished work will be shown in the History tab.
 
-**As** an student,<br>
+**As** an student who want to know what task he/she finished,<br>
 **I** want to see my work history<br>
 **So** that the history tab will remind me of what I have done.<br>
 
