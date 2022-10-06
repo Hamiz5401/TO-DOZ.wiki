@@ -36,7 +36,7 @@
 
 ## 4. The missing task will be in a Missing tab.
 
-**As** a student who want to know his/her missing work,<br>
+**As** a student who want to know my missing work,<br>
 **I** want to see the task that is missing<br>
 **So** that I know which task I forgot to do.<br>
 
@@ -47,7 +47,7 @@
 
 ## 5. The finished work will be shown in the History tab.
 
-**As** an student who want to know what task he/she finished,<br>
+**As** an student who want to know what task my finished,<br>
 **I** want to see my work history<br>
 **So** that the history tab will remind me of what I have done.<br>
 
