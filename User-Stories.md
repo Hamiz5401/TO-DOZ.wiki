@@ -1,4 +1,4 @@
-## 1. Can create their own to-do
+## 1. Users can create their own to-do
 
 **As** a student,<br>
 **I** want to create my own to-do list<br>
@@ -6,8 +6,8 @@
 
 **Acceptance Criteria:**<br>
     &emsp;&emsp;**Given** that I'm an authenticated user,<br> 
-    &emsp;&emsp;**When** I enter the web and create a to-do list,<br>
-    &emsp;&emsp;**Then** the web shows the page to add the to-do list and after that the created to-do appears on the web page.
+    &emsp;&emsp;**When** I enter the web and create a task,<br>
+    &emsp;&emsp;**Then** the created task appears on the web page.
 ## 2. High Priority tasks will show on home page
 **As** an authenticated student.
 **I** want to know what task is the most important.
