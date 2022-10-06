@@ -47,7 +47,7 @@
 
 ## 5. The finished work will be shown in the History tab.
 
-**As** an student who want to know what task my finished,<br>
+**As** a student who want to know what task my finished,<br>
 **I** want to see my work history<br>
 **So** that the history tab will remind me of what I have done.<br>
 
