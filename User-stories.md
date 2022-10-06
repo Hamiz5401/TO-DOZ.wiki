@@ -1,6 +1,6 @@
-## 1. Users can create their own to-do
+## 1. Can create their own to-do
 
-**As** a User,<br>
+**As** a student,<br>
 **I** want to create my own to-do list<br>
 **So** that I can keep track of my tasks.<br>
 
@@ -10,9 +10,9 @@
     &emsp;&emsp;**Then** the web shows the page to add the to-do list and after that the created to-do appears on the web page.
 
 
-## 2. Users can edit their own to-do
+## 2. Can edit their own to-do
 
-**As** a User,<br>
+**As** a student,<br>
 **I** want to edit my own to-do<br>
 **So** that I can update or change the tasks.<br>
 
@@ -22,9 +22,9 @@
     &emsp;&emsp;**Then** the web show the page to edit the to-do list<br>
     &emsp;&emsp;Click Save then the edited to-do list appears on the web page.<br>
 
-## 3. Users can delete their own to-do
+## 3. Can delete their own to-do
 
-**As** a User,<br>
+**As** a student,<br>
 **I** want to delete my own to-do<br>
 **So** that I can discard the tasks.<br>
 
@@ -36,7 +36,7 @@
 
 ## 4. The missing task will be in a Missing tab.
 
-**As** a User,<br>
+**As** a student,<br>
 **I** want to see the task that is missing<br>
 **So** that I know which task I forgot to do.<br>
 
@@ -45,9 +45,9 @@
 	&emsp;&emsp;**When** I enter my own to-do list,<br>
 	&emsp;&emsp;**Then** the to-do list should display the task that went missing in the missing tab.<br>
 
-## 5. Finished work will be shown in the History tab.
+## 5. The finished work will be shown in the History tab.
 
-**As** an authenticated user,<br>
+**As** an student,<br>
 **I** want to see my work history<br>
 **So** that the history tab will remind me of what I have done.<br>
 
