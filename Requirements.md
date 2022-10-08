@@ -26,7 +26,7 @@ Optional Features:
 24. Filter is at the end of every list on the home and history pages.
 25. User can mark a task as done and undo it.
 <br>
-Optional Features:
-1. Task background color will change if the task is near the deadline
-2. User can change the task view
+Optional Features:<br>
+1. Task background color will change if the task is near the deadline<br>
+2. User can change the task view<br>
 3. User can change bright color to dark color
