@@ -6,4 +6,3 @@ This wiki page provides additional information about the project and how it is d
 * [[User Stories]]
 * [[Vision Statement]] 
 * [[Requirements]]
-* [[Development Plan]]
