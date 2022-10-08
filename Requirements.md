@@ -1,3 +1,4 @@
+Main Features:
 1. User can create a task.
 2. User can delete the task.
 3. User can edit tasks.
@@ -15,6 +16,7 @@
 15. To-do of google classroom can not add, edit and delete.
 16. To-do always shows the sign of missing, if it’s missing.
 17. On a task detail page it will have a title, deadline, marker, status, edit, done, and delete buttons.
+Optional Features:
 18. User can log out.
 19. Not logging in user can't see any task.
 20. New list is added at the bottom of the lists on the main page.
@@ -23,3 +25,5 @@
 23. On the history page each list will have done tasks, tasks were done in the time bar and a rating or list with no done for label.
 24. Filter is at the end of every list on the home and history page.
 25. User can mark a task as done and undo it.
+Optional Features:
+1.
