@@ -23,7 +23,10 @@ Optional Features:
 21. Each list on the main page shows its remaining task.
 22. User can delete lists except for the google classroom list.
 23. On the history page each list will have done tasks, tasks were done in the time bar and a rating or list with no done for label.
-24. Filter is at the end of every list on the home and history page.
+24. Filter is at the end of every list on the home and history pages.
 25. User can mark a task as done and undo it.
+<br>
 Optional Features:
-1.
+1. Task background color will change if the task is near the deadline
+2. User can change the task view
+3. User can change bright color to dark color
