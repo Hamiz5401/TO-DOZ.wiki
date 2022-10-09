@@ -55,5 +55,5 @@
 **So** I can add task to each class conveniently without having to manually add class myself<br>
 
 **Acceptance criteria:**<br>
-	&emsp;&emsp;**Given**  that i logged in,<br> &emsp;&emsp;**When** i want to assign task to class,<br> &emsp;&emsp;**Then** all the class from google classroom is available for me to select.
+	&emsp;&emsp;**Given**  that I logged in,<br> &emsp;&emsp;**When** I want to assign task to class,<br> &emsp;&emsp;**Then** all the class from google classroom is available for me to select.
 
