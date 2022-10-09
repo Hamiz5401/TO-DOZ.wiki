@@ -16,6 +16,8 @@ A completed project proposal with a screen mockup and a new GitHub repository wi
 1. Have a GitHub repository
 2. the repository has wiki documents
 3. Project proposal is completed
+4. Domain model approved by TA.
+5. Screen mockups cover all the important pages.
 # Retrospective Summary
 1. Project scope has to be increased
 2. Mockup screen has to be changed
