@@ -1,5 +1,5 @@
 # Goal
-A working web application using Django with the basic function of a todo list.
+A working web application using Django with the basic function of a to-do list.
 # Features
 1. Web page shows to-do, a to-do list.
 2. Web page contains the Home, History, and Detail pages.
@@ -15,7 +15,8 @@ A working web application using Django with the basic function of a todo list.
 2. Implement a to-do list.
 3. Implement statistics.
 4. Implement user function.
+5. Implement a to-do card.
 # Evaluation Criteria
-1. Object contains basic functions and shows information.
-2. Website work basically correctly.
+1. Web application contains basic functions and shows information.
+2. Website works correctly.
 # Retrospective Summary
