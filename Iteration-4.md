@@ -17,4 +17,4 @@ A working to-do list application with many features
 3. Missing to-do is marked as a high priority.
 4. To-do show statistics.
 # Retrospective Summary
-
+1. Adding features went well.
