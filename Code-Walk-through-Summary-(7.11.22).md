@@ -1,4 +1,4 @@
-Artifact: project source code, iteration 4 wiki, Proposal, Prototype, Ku polls source code<br>
+Artifact: project source code, iteration 4 wiki, Proposal, Prototype<br>
 The goal is to find defects and let every member catch up to each other and also let every member suggest their idea of improvement.<br>
 
 Participants<br>
