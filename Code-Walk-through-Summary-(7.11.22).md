@@ -27,3 +27,5 @@ Summary of issues & important points.
 12. Implement priority task (not implemented yet).
 13. Move the logout button away from the edge of the screen.
 14. Add styling to the log-out page.
+15. Add more tests for models.
+16. Get a codecov badge for the repository.
