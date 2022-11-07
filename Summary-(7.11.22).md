@@ -22,8 +22,8 @@ Summary of issues & important points.
 7. Still choosing a method for storing data.
 8. Still deciding how often to pull data.
 9. Remove comments in `views.py`(line 136).
-10. Remove `get_context_data` in `views.py` (line 134)
-11. Add default text (`no detail provided`) that can be changed when creating a task.
+10. Unnessary method.
+11. Create default in task created 
 12. Implement priority task (not implemented yet).
 13. Move the logout button away from the edge of the screen.
 14. Add styling to the log-out page.
