@@ -8,4 +8,4 @@ A working to-do list web application with Externalized configuration data and ch
 # Evaluation Criteria
 1. Discord notification work for a user that links to discord 
 # Retrospective Summary
-1. Github action can be simplified and work many tasks now
+Github action can be simplified and work many tasks now
