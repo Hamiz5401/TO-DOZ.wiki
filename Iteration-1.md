@@ -13,6 +13,3 @@ A completed project proposal with a screen mockup and a new GitHub repository wi
 4. Agree on selected components and tools
 5. Write wiki documents
 5. Screen mockups cover all the important pages.
-# Retrospective Summary
-1. Project scope has to be increased
-2. Mockup screen has to be changed
