@@ -6,16 +6,14 @@ A working web application using Django with the basic function of a to-do list.
 3. Users can add, edit, and delete to-do and to-do lists.
 4. Users can mark their task as done and remark as undone.
 5. To-do show in the right list on the page.
-6. To-do show title, deadline, and detail.
+6. To-do show title, deadline
 7. To-do show the right status and sign
-8. To-do show statistics.
-9. Website navigates to the correct page.
+8. Website navigates to the correct page.
 # Tasks
 1. Initialize the project in Django.
 2. Implement a to-do list.
-3. Implement statistics.
-4. Implement user function.
-5. Implement a to-do card.
+3. Implement user function.
+4. Implement a to-do card.
 # Evaluation Criteria
 1. Web application contains basic functions and shows information.
 2. Website works correctly.
