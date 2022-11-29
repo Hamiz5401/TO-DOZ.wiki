@@ -1,6 +1,6 @@
 # Goal
 A completed project proposal with a screen mockup and a new GitHub repository with a project wiki
-# Features
+# Progress
 1. A completed project proposal
 2. Screen mockup
 3. Selected components and tools
@@ -12,11 +12,6 @@ A completed project proposal with a screen mockup and a new GitHub repository wi
 3. Make a screen mockup
 4. Agree on selected components and tools
 5. Write wiki documents
-# Evaluation Criteria
-1. Have a GitHub repository
-2. the repository has wiki documents
-3. Project proposal is completed
-4. Domain model approved by TA.
 5. Screen mockups cover all the important pages.
 # Retrospective Summary
 1. Project scope has to be increased
