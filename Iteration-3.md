@@ -11,4 +11,4 @@ A working to-do list application that is connected to google classroom.
 1. When the user logged in a task in google classroom is shown in the to-do list.
 2. Done button is placed next to a task.
 # Retrospective Summary
-1. Classroom API is not easy to work with.
+don't skip any document in the thing that you never learn before.
