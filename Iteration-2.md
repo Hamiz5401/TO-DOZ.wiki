@@ -18,3 +18,4 @@ A working web application using Django with the basic function of a to-do list.
 1. Web application contains basic functions and shows information.
 2. Website works correctly.
 # Retrospective Summary
+We should do own tasks done early because some tasks of other is depend on your task
