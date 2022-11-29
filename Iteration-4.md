@@ -12,9 +12,7 @@ A working to-do list application with many features
 3. Implement deleting a task.
 4. Implement editing a task.
 # Evaluation Criteria
-1. Users can sort and filter their to-do lists.
-2. To-do can be marked as high priority and shown in the right position.
-3. Missing to-do is marked as a high priority.
-4. To-do show statistics.
+1. To-do can be marked as high priority and shown in the right position.
+2. Missing to-do is marked as a high priority.
 # Retrospective Summary
 1. Adding features went well.
