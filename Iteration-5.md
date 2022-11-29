@@ -10,4 +10,4 @@ A working to-do list web application with optional features and better appearanc
 1. When the task is near the deadline the application will notify the user via discord.
 2. Every template has CSS code that makes the website look more user-friendly with appropriate colors.
 # Retrospective Summary
-1.Discord notification is not implemented
+we have learn a funny thing that is css and html.
