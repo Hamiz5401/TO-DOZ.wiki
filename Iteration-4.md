@@ -14,4 +14,4 @@ A working to-do list application with many features
 # Evaluation Criteria
 1. Task and List objects can add, edit and delete
 # Retrospective Summary
-1. Adding features went well.
+using the django template is easy if it's avalible.
