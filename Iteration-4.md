@@ -8,6 +8,7 @@ A working to-do list application with many features
 2. Detect/find classroom api bugs
 3. Fix bugs within our knowledge
 # Evaluation Criteria
-1. 
+1. Our web page is easier to navigate
+2. Google api produce less bugs
 # Retrospective Summary
-using the django template is easy if it's avalible.
+Even though there are many documents for us to use but its still not enough, in finding bugs we need to fully understand them.
