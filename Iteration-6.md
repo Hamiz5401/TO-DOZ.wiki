@@ -13,4 +13,4 @@ A working to-do list web application with automated tests, raising error and cle
 2. The table page show all to-do.
 3. To-do can be filtered and sorted.
 # Retrospective Summary
-1. Many problems has been found by doing code review and being fixed in this and next iteration.
+Many problems has been found by doing code review and being fixed in this and next iteration.
