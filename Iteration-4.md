@@ -1,17 +1,13 @@
 # Goal
 A working to-do list application with many features
 # Features
-1. Edit task
-2. Add a new list
-3. Add a new task
-4. Delete a task
-5. Delete a list
+1. Improve page navigation
+2. Fix google classroom api bugs
 # Tasks
-1. Implement creating a new list.
-2. Implement creating a new task.
-3. Implement deleting a task.
-4. Implement editing a task.
+1. Clean web page
+2. Detect/find classroom api bugs
+3. Fix bugs within our knowledge
 # Evaluation Criteria
-1. Task and List objects can add, edit and delete
+1. 
 # Retrospective Summary
 using the django template is easy if it's avalible.
